@@ -1,7 +1,7 @@
 # onionbot
 
-[Chinachu](https://github.com/Chinachu/Chinachu)のイベントを、Slackに通知。  
-現状は録画の開始と終了にのみ対応。
+[Chinachu](https://github.com/Chinachu/Chinachu)のイベントを、Slack（及び互換性があるwebhook）に通知するBOT。  
+現在は録画の開始と終了にのみ対応。
 
 - [[動作環境]]
 
