@@ -4,51 +4,8 @@
 現在は録画の開始と終了にのみ対応。
 
 - [[動作環境]]
+- [[設置の手順]]
 
-
-## ■設置の手順
-
-### リポジトリをクローン
-
-```
-git clone git@github.com:pooza/onionbot.git
-```
-
-### 依存するgemのインストール
-
-```
-cd onionbot
-bundle install
-```
-
-### local.yamlを編集
-
-```
-vi config/local.yaml
-```
-
-以下、設定例。
-/slack/hooks/* に、SlackのWebhookと互換性のあるものを列挙。  
-（拙作[tomato-toot](https://github.com/pooza/tomato-toot)も該当）
-
-```
-chinachu:
-  url: http://localhost:20772/ #ChinachuのURL
-slack:
-  hooks:
-    - https://hooks.slack.com/services/xxxxx
-    - https://discordapp.com/api/webhooks/xxxxx/slack
-    - https://mstdn.b-shock.org/webhook/v1.0/toot/xxxxx
-```
-
-### syslog設定
-
-onionbotというプログラム名で、syslogに出力している。  
-以下、rsyslogでの設定例。
-
-```
-:programname, isequal, "onionbot" -/var/log/onionbot.log
-```
 
 ## ■操作
 
