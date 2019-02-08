@@ -3,10 +3,8 @@
 [Chinachu](https://github.com/Chinachu/Chinachu)のイベントを、Slackに通知。  
 現状は録画の開始と終了にのみ対応。
 
-## ■動作要件
+- [[動作環境]]
 
-- 既にChinachu一式が構築済み。
-- SlackのWebフックを作成済み。
 
 ## ■設置の手順
 
